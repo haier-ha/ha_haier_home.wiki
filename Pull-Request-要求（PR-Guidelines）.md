@@ -3,7 +3,7 @@
 > 面向贡献者：提交前请逐条对照「一、提交前自查清单」。
 > 面向维护者：合并前请逐条对照「五、维护者评审 Checklist」。
 >
-> 环境搭建与命令细节见 [`DEVELOPER.md`](DEVELOPER.md)，协作约定见 [`CONTRIBUTING.md`](CONTRIBUTING.md)。本文与二者不冲突，是对「PR 准入」这一环节的收敛与量化。
+> 环境搭建与命令细节见 [`DEVELOPER.md`](https://github.com/haier-ha/ha_haier_home/blob/main/DEVELOPER.md)，协作约定见 [`https://github.com/haier-ha/ha_haier_home/blob/main/CONTRIBUTING.md`](CONTRIBUTING.md)。本文与二者不冲突，是对「PR 准入」这一环节的收敛与量化。
 
 ---
 
